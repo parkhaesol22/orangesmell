@@ -16,7 +16,7 @@ export default function Footer() {
             <span>주소 : 서울특별시 송파구 오금로13길 9, 5층 5656호(방이동, 석정빌딩)</span>
           </p>
           <p>
-            <span>대표메일 : orange251120@naver.com</span>
+            <span>대표메일 : orange251120@nate.com</span>
             <span className="mx-2">|</span>
             <span>대표번호 : 070-5050-2719</span>
             <span className="mx-2">|</span>
